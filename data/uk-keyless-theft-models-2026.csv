@@ -1,0 +1,9 @@
+make_model,uk_risk_tier,keyless_relay_target,recommended_protection
+Range Rover / Range Rover Sport,Very High,True,Rigid home Faraday box + steering lock + tracker + spare key shielded
+Ford Fiesta / Focus / Puma,Very High,True,Sleep-mode fob check + Faraday box at home + pouch away
+BMW 3 Series / X5 / 1 Series,High,True,Motion-sensor fob check + rigid Faraday box for main & spare key
+Mercedes-Benz C-Class / A-Class / GLC,High,True,Double-press lock sleep check + Faraday home box + pocket pouch
+Toyota RAV4 / C-HR / Lexus RX,High,True,Faraday shielding + physical steering wheel lock + CAN-bus awareness
+Volkswagen Golf / Tiguan / Audi A3,Medium-High,True,Faraday box away from front door + spare key test every 90 days
+Nissan Qashqai / Juke,Medium-High,True,Rigid Faraday box overnight + dual pouch rotation
+Hyundai Tucson / Kia Sportage,Medium-High,True,Faraday box for both fobs + 10-second driveway test

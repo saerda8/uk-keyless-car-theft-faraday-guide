@@ -1,0 +1,54 @@
+{
+  "updated": "2026-12-17",
+  "interactive_test": "https://aerofoxglobal.com/pages/uk-faraday-car-key-test",
+  "uk_models": [
+    {
+      "make_model": "Range Rover / Range Rover Sport",
+      "uk_risk_tier": "Very High",
+      "keyless_relay_target": true,
+      "recommended_protection": "Rigid home Faraday box + steering lock + tracker + spare key shielded"
+    },
+    {
+      "make_model": "Ford Fiesta / Focus / Puma",
+      "uk_risk_tier": "Very High",
+      "keyless_relay_target": true,
+      "recommended_protection": "Sleep-mode fob check + Faraday box at home + pouch away"
+    },
+    {
+      "make_model": "BMW 3 Series / X5 / 1 Series",
+      "uk_risk_tier": "High",
+      "keyless_relay_target": true,
+      "recommended_protection": "Motion-sensor fob check + rigid Faraday box for main & spare key"
+    },
+    {
+      "make_model": "Mercedes-Benz C-Class / A-Class / GLC",
+      "uk_risk_tier": "High",
+      "keyless_relay_target": true,
+      "recommended_protection": "Double-press lock sleep check + Faraday home box + pocket pouch"
+    },
+    {
+      "make_model": "Toyota RAV4 / C-HR / Lexus RX",
+      "uk_risk_tier": "High",
+      "keyless_relay_target": true,
+      "recommended_protection": "Faraday shielding + physical steering wheel lock + CAN-bus awareness"
+    },
+    {
+      "make_model": "Volkswagen Golf / Tiguan / Audi A3",
+      "uk_risk_tier": "Medium-High",
+      "keyless_relay_target": true,
+      "recommended_protection": "Faraday box away from front door + spare key test every 90 days"
+    },
+    {
+      "make_model": "Nissan Qashqai / Juke",
+      "uk_risk_tier": "Medium-High",
+      "keyless_relay_target": true,
+      "recommended_protection": "Rigid Faraday box overnight + dual pouch rotation"
+    },
+    {
+      "make_model": "Hyundai Tucson / Kia Sportage",
+      "uk_risk_tier": "Medium-High",
+      "keyless_relay_target": true,
+      "recommended_protection": "Faraday box for both fobs + 10-second driveway test"
+    }
+  ]
+}
